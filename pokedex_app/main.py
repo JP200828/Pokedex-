@@ -1,8 +1,3 @@
-"""
-Aplicación de escritorio con Tkinter y PokeAPI.
-Interfaz moderna con diseño inspirado en Pokémon.
-"""
-
 import io
 import threading
 import tkinter as tk
