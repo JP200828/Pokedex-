@@ -1,7 +1,3 @@
-"""
-Módulo para consultar y procesar información desde PokeAPI.
-"""
-
 import io
 import requests
 from typing import Optional, Dict, Any
